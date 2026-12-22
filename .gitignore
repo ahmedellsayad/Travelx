@@ -1,0 +1,5 @@
+node_modules/
+.env
+.env.*
+Front-end/data/users.json
+Front-end/data/users.json.*.tmp
